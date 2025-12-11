@@ -1,0 +1,168 @@
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  transition: var(--transition-normal);
+  border: 2px solid transparent;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.userHouse {
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+.houseGryffindor {
+  border-color: var(--gryffindor-primary);
+}
+
+.houseSlytherin {
+  border-color: var(--slytherin-primary);
+}
+
+.houseHufflepuff {
+  border-color: #ecb939;
+}
+
+.houseRavenclaw {
+  border-color: var(--ravenclaw-primary);
+}
+
+.favoriteBtn {
+  position: absolute;
+  top: var(--spacing-sm);
+  right: var(--spacing-sm);
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-fast);
+}
+
+.favoriteBtn:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: scale(1.1);
+}
+
+.favorited {
+  color: var(--gold);
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.imageWrapper {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-normal);
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: var(--text-secondary);
+  gap: var(--spacing-sm);
+}
+
+.placeholderIcon {
+  width: 48px;
+  height: 48px;
+  opacity: 0.5;
+}
+
+.placeholderText {
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+.content {
+  padding: var(--spacing-md);
+}
+
+.name {
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-xs);
+  color: var(--text-primary);
+}
+
+.house {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--spacing-sm);
+}
+
+.house.houseGryffindor {
+  background: var(--gryffindor-primary);
+  color: var(--gryffindor-secondary);
+}
+
+.house.houseSlytherin {
+  background: var(--slytherin-primary);
+  color: #aaa;
+}
+
+.house.houseHufflepuff {
+  background: var(--hufflepuff-primary);
+  color: var(--hufflepuff-secondary);
+}
+
+.house.houseRavenclaw {
+  background: var(--ravenclaw-primary);
+  color: var(--ravenclaw-secondary);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+}
+
+.tag {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.actor {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
