@@ -1,0 +1,30 @@
+.header {
+  padding: var(--spacing-xl) 0 var(--spacing-md);
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: var(--spacing-lg);
+}
+
+.title {
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: var(--spacing-xs);
+}
+
+.count {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.empty {
+  text-align: center;
+  padding: var(--spacing-xl) * 3;
+  color: var(--text-secondary);
+}
+
+.empty p {
+  margin-bottom: var(--spacing-sm);
+}
+
+.empty p:first-child {
+  font-size: 1.2rem;
+}
