@@ -1,0 +1,240 @@
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm) var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  transition: var(--transition-fast);
+}
+
+.backBtn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: var(--spacing-xl);
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid transparent;
+}
+
+.houseGryffindor {
+  border-color: var(--gryffindor-primary);
+}
+
+.houseSlytherin {
+  border-color: var(--slytherin-primary);
+}
+
+.houseHufflepuff {
+  border-color: #ecb939;
+}
+
+.houseRavenclaw {
+  border-color: var(--ravenclaw-primary);
+}
+
+.imageSection {
+  background: var(--bg-secondary);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 400px;
+}
+
+.placeholder {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: var(--text-secondary);
+  gap: var(--spacing-md);
+}
+
+.placeholderIcon {
+  width: 80px;
+  height: 80px;
+  opacity: 0.4;
+}
+
+.placeholderText {
+  font-size: 1rem;
+  opacity: 0.5;
+}
+
+.infoSection {
+  padding: var(--spacing-xl);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.name {
+  font-size: 2rem;
+  color: var(--gold);
+  margin: 0;
+}
+
+.favoriteBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: transparent;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  transition: var(--transition-fast);
+}
+
+.favoriteBtn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.favorited {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--bg-primary);
+}
+
+.favorited:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.altNames {
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-bottom: var(--spacing-md);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.house {
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.house.houseGryffindor {
+  background: var(--gryffindor-primary);
+  color: var(--gryffindor-secondary);
+}
+
+.house.houseSlytherin {
+  background: var(--slytherin-primary);
+  color: #aaa;
+}
+
+.house.houseHufflepuff {
+  background: var(--hufflepuff-primary);
+  color: var(--hufflepuff-secondary);
+}
+
+.house.houseRavenclaw {
+  background: var(--ravenclaw-primary);
+  color: var(--ravenclaw-secondary);
+}
+
+.tag {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.deceased {
+  background: var(--accent);
+  color: white;
+}
+
+.actor {
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.actor strong {
+  color: var(--text-primary);
+}
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.infoItem {
+  padding: var(--spacing-sm);
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-sm);
+}
+
+.infoItem dt {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--spacing-xs);
+}
+
+.infoItem dd {
+  font-size: 1rem;
+  color: var(--text-primary);
+  text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+  .detail {
+    grid-template-columns: 1fr;
+  }
+
+  .imageSection {
+    max-height: 300px;
+    overflow: hidden;
+  }
+
+  .name {
+    font-size: 1.5rem;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .favoriteBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}
