@@ -129,6 +129,25 @@ Characters from the user's selected house are highlighted and sorted to appear f
 | `npm run preview` | Preview production build locally |
 | `npm run lint` | Run ESLint |
 
+## Troubleshooting
+
+### Console errors related to Chrome extensions
+
+If you see errors like these in the console:
+
+```
+Denying load of chrome-extension://xxx/icons/pin-32.png
+GET chrome-extension://invalid/ net::ERR_FAILED
+```
+
+These are **not related to this project**. They come from browser extensions (like "Pin Tab" or similar). To fix:
+
+1. Open `chrome://extensions/` in your browser
+2. Disable or remove the extension causing the issue
+3. Reload the page
+
+The application works correctly regardless of these errors.
+
 ## Browser Support
 
 - Chrome (latest)
